@@ -1,4 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
-  <component name="ProjectRootManager" version="2" project-jdk-name="~/git-personal/py_ent/.venv" project-jdk-type="Python SDK" />
+  <component name="AhkProjectSettings">
+    <option name="defaultAhkSdk" value="AutoHotkey v2.0.19" />
+  </component>
+  <component name="ProjectRootManager" version="2" project-jdk-name="D:\Programming\py_in_ent\.venv" project-jdk-type="Python SDK" />
 </project>
